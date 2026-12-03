@@ -1,5 +1,9 @@
 # Airdrop Eligibility Checker
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Python 3](https://img.shields.io/badge/python-3-blue)](scripts/check.py)
+[![API key: not required](https://img.shields.io/badge/API%20key-not%20required-brightgreen)](reference/eligibility-rules.md)
+
 Check a wallet against an airdrop's published criteria before
 chasing it — active days, transaction count, volume, balance,
 holding time, and required tasks — scored 0 to 100, with an

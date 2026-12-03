@@ -1,0 +1,101 @@
+{
+  "airdrop": "Astra Airdrop",
+  "as_of": "2026-12-03",
+  "chain": "Solana",
+  "claim_fee_usd": 2.0,
+  "claim_window_days": 5.0,
+  "criteria": {
+    "min_active_days": 30.0,
+    "min_balance_usd": 10.0,
+    "min_holding_days": 30.0,
+    "min_tx_count": 10.0,
+    "min_volume_usd": 100.0,
+    "required_tasks": [
+      "join_discord",
+      "swap_once"
+    ]
+  },
+  "eligibility_score": 4,
+  "estimated_value_usd": 1.5,
+  "flags": [
+    {
+      "id": "active_days_below_min",
+      "reason": "Active days below the minimum \u2014 the wallet has not been active long enough",
+      "weight": 15
+    },
+    {
+      "id": "tx_count_below_min",
+      "reason": "Transaction count below the minimum \u2014 the wallet has too few on-chain actions",
+      "weight": 15
+    },
+    {
+      "id": "volume_below_min",
+      "reason": "Volume below the minimum \u2014 the wallet has not moved enough value",
+      "weight": 15
+    },
+    {
+      "id": "balance_below_min",
+      "reason": "Balance below the minimum \u2014 the wallet holds too little at snapshot time",
+      "weight": 10
+    },
+    {
+      "id": "holding_below_min",
+      "reason": "Holding days below the minimum \u2014 the wallet has not held long enough",
+      "weight": 10
+    },
+    {
+      "id": "claim_cost_over_value",
+      "reason": "Claim fee is higher than the estimated airdrop value \u2014 claiming loses money",
+      "weight": 10
+    },
+    {
+      "id": "claim_window_short",
+      "reason": "Claim window under 7 days \u2014 little time left to fix gaps or claim",
+      "weight": 5
+    },
+    {
+      "id": "missing_task",
+      "reason": "Required task not done: join_discord",
+      "task": "join_discord",
+      "weight": 8
+    },
+    {
+      "id": "missing_task",
+      "reason": "Required task not done: swap_once",
+      "task": "swap_once",
+      "weight": 8
+    }
+  ],
+  "green_flags": [],
+  "hard_blockers": [
+    {
+      "id": "wallet_created_after_snapshot",
+      "reason": "Wallet was created after the snapshot date \u2014 it cannot be eligible for this airdrop, whatever it does now"
+    },
+    {
+      "id": "sybil_flagged",
+      "reason": "Wallet is flagged as Sybil by the project \u2014 the allocation is withheld even if every other criterion is met"
+    },
+    {
+      "id": "kyc_required",
+      "reason": "This airdrop requires KYC \u2014 no identity documents are ever submitted for a free claim"
+    }
+  ],
+  "missing_tasks": [
+    "join_discord",
+    "swap_once"
+  ],
+  "skill": "airdrop-eligibility-checker",
+  "unknown_facts": [],
+  "verdict": "NOT ELIGIBLE",
+  "verdict_meaning": "Hard blocker \u2014 the wallet cannot receive this airdrop",
+  "version": "1.0.0",
+  "wallet": {
+    "active_days": 5.0,
+    "balance_usd": 0.0,
+    "completed_tasks": [],
+    "holding_days": 3.0,
+    "tx_count": 2.0,
+    "volume_usd": 0.0
+  }
+}

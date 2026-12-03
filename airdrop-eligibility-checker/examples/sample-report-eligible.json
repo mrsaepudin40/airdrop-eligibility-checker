@@ -1,0 +1,63 @@
+{
+  "airdrop": "Lumen Airdrop",
+  "as_of": "2026-12-03",
+  "chain": "Base",
+  "claim_fee_usd": 0.5,
+  "claim_window_days": 30.0,
+  "criteria": {
+    "min_active_days": 30.0,
+    "min_balance_usd": 10.0,
+    "min_holding_days": 30.0,
+    "min_tx_count": 10.0,
+    "min_volume_usd": 100.0,
+    "required_tasks": [
+      "bridge_once",
+      "swap_once",
+      "hold_nft"
+    ]
+  },
+  "eligibility_score": 100,
+  "estimated_value_usd": 45.0,
+  "flags": [],
+  "green_flags": [
+    {
+      "id": "all_criteria_met",
+      "reason": "Every numeric criterion is met"
+    },
+    {
+      "id": "all_tasks_done",
+      "reason": "Every required task is done"
+    },
+    {
+      "id": "volume_2x_min",
+      "reason": "Volume is at least 2x the minimum \u2014 comfortably above the bar"
+    },
+    {
+      "id": "holding_2x_min",
+      "reason": "Holding time is at least 2x the minimum \u2014 comfortably above the bar"
+    },
+    {
+      "id": "claim_value_over_fee",
+      "reason": "Estimated value is at least 2x the claim fee \u2014 the claim is worth it"
+    }
+  ],
+  "hard_blockers": [],
+  "missing_tasks": [],
+  "skill": "airdrop-eligibility-checker",
+  "unknown_facts": [],
+  "verdict": "ELIGIBLE",
+  "verdict_meaning": "Wallet meets the published criteria \u2014 claim it when the window opens",
+  "version": "1.0.0",
+  "wallet": {
+    "active_days": 45.0,
+    "balance_usd": 120.0,
+    "completed_tasks": [
+      "bridge_once",
+      "swap_once",
+      "hold_nft"
+    ],
+    "holding_days": 90.0,
+    "tx_count": 22.0,
+    "volume_usd": 350.0
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "airdrop": "Nova Airdrop",
+  "as_of": "2026-12-03",
+  "chain": "Arbitrum",
+  "claim_fee_usd": 1.0,
+  "claim_window_days": 14.0,
+  "criteria": {
+    "min_active_days": 30.0,
+    "min_balance_usd": 50.0,
+    "min_holding_days": 60.0,
+    "min_tx_count": 20.0,
+    "min_volume_usd": 500.0,
+    "required_tasks": [
+      "join_discord",
+      "follow_x",
+      "swap_once"
+    ]
+  },
+  "eligibility_score": 62,
+  "estimated_value_usd": 25.0,
+  "flags": [
+    {
+      "id": "active_days_below_min",
+      "reason": "Active days below the minimum \u2014 the wallet has not been active long enough",
+      "weight": 15
+    },
+    {
+      "id": "volume_below_min",
+      "reason": "Volume below the minimum \u2014 the wallet has not moved enough value",
+      "weight": 15
+    },
+    {
+      "id": "missing_task",
+      "reason": "Required task not done: follow_x",
+      "task": "follow_x",
+      "weight": 8
+    }
+  ],
+  "green_flags": [
+    {
+      "id": "claim_value_over_fee",
+      "reason": "Estimated value is at least 2x the claim fee \u2014 the claim is worth it"
+    }
+  ],
+  "hard_blockers": [],
+  "missing_tasks": [
+    "follow_x"
+  ],
+  "skill": "airdrop-eligibility-checker",
+  "unknown_facts": [],
+  "verdict": "ALMOST THERE",
+  "verdict_meaning": "Wallet is close \u2014 fix the gaps listed below before the snapshot or the claim window closes",
+  "version": "1.0.0",
+  "wallet": {
+    "active_days": 25.0,
+    "balance_usd": 80.0,
+    "completed_tasks": [
+      "join_discord",
+      "swap_once"
+    ],
+    "holding_days": 75.0,
+    "tx_count": 25.0,
+    "volume_usd": 420.0
+  }
+}
